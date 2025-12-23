@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.1/css/all.min.css"
+      integrity="sha512-KfkfwYDsLkIlwQp6LFnl8zNdLGxu9YAA1QvwINks4PhcElQSvqcyVLLD9aMhXd13uQjoXtEKNosOWaZqXgel0g=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <title>About</title>
+    <link rel="stylesheet" href="styles/style.css" />
+  </head>
+  <body>
+    <!--! header section start  -->
+    <header class="header">
+      <a href="#" class="logo">
+        <img src="images/logo.png" alt="logo" />
+      </a>
+      <nav class="navbar">
+        <a href="index.html">Ana Sayfa</a>
+        <a href="about.html" class="active">Hakkımda</a>
+        <a href="menu.html">Menü</a>
+        <a href="products.html">Ürünler</a>
+        <a href="review.html">Yorumlar</a>
+        <a href="contact.html">İletişim</a>
+        <a href="blogs.html">Blog</a>
+      </nav>
+
+      <div class="buttons">
+        <button id="search-btn">
+          <i class="fas fa-search"></i>
+        </button>
+        <button id="cart-btn">
+          <i class="fas fa-shopping-cart"></i>
+        </button>
+        <button id="menu-btn">
+          <i class="fas fa-bars"></i>
+        </button>
+      </div>
+
+      <div class="search-form">
+        <input
+          type="text"
+          class="search-input"
+          id="search-box"
+          placeholder="search here"
+        />
+        <i class="fas fa-search"></i>
+      </div>
+
+      <div class="cart-items-container">
+        <div class="cart-item">
+          <i class="fas fa-times"></i>
+          <img src="images/menu-1.png" alt="menu" />
+          <div class="content">
+            <h3>sepet ögesi 01</h3>
+            <div class="price">TL 150.99/-</div>
+          </div>
+        </div>
+        <div class="cart-item">
+          <i class="fas fa-times"></i>
+          <img src="images/menu-2.png" alt="menu" />
+          <div class="content">
+            <h3>sepet ögesi 02</h3>
+            <div class="price">TL 150.99/-</div>
+          </div>
+        </div>
+        <div class="cart-item">
+          <i class="fas fa-times"></i>
+          <img src="images/menu-3.png" alt="menu" />
+          <div class="content">
+            <h3>sepet ögesi 03</h3>
+            <div class="price">TL 150.99/-</div>
+          </div>
+        </div>
+        <div class="cart-item">
+          <i class="fas fa-times"></i>
+          <img src="images/menu-4.png" alt="menu" />
+          <div class="content">
+            <h3>sepet ögesi 04</h3>
+            <div class="price">TL 150.99/-</div>
+          </div>
+        </div>
+        <a href="#" class="btn">şimdi ödeme yap</a>
+      </div>
+    </header>
+    <!--! header section end  -->
+
+    <!--! about section start  -->
+    <section class="about" id="about">
+      <h1 class="heading">Hakkımızda<span></span></h1>
+      <div class="row">
+        <div class="image">
+          <img src="images/about.jpg" alt="about" />
+        </div>
+        <div class="content">
+          <h3>Burgerlerimizin Gizli Tarifi Nedir?</h3>
+          <p>
+            Lezzetimizin sırrı, özenle seçilmiş malzemeler, 
+            ustalıkla hazırlanmış tarifler ve tutkuyla yapılan sunumda saklı.
+             Her ısırıkta kaliteyi ve tazeliği hissedeceksiniz.
+
+          </p>
+          <p>
+            Damak tadınıza hitap eden özel karışımlrımızla,
+            burger deneyiminizi bir üst seviyeye taşıyoruz.
+          </p>
+          <p>
+            Sadece bir burger değil, bir lezzet yolculuğu sunuyoruz.
+            Hazır mısınız?
+          </p>
+          <a href="#" class="btn">daha fazla bilgi edin</a>
+        </div>
+      </div>
+    </section>
+    <!--! about section end  -->
+
+    <!--! footer section start  -->
+    <section class="footer">
+      <div class="search">
+        <input type="text" class="search-input" placeholder="search" />
+        <button class="btn btn-primary"><search></search></button>
+      </div>
+      <div class="share">
+        <a href="#" class="fab fa-facebook"></a>
+        <a href="#" class="fab fa-twitter"></a>
+        <a href="#" class="fab fa-instagram"></a>
+        <a href="#" class="fab fa-linkedin"></a>
+        <a href="#" class="fab fa-pinterest"></a>
+      </div>
+
+      <div class="links">
+        <a href="#">Ana Sayfa</a>
+        <a href="#" class="active">Hakkımda</a>
+        <a href="#">Menü</a>
+        <a href="#">Ürünler</a>
+        <a href="#">Yorumlar</a>
+        <a href="#">İletişim</a>
+        <a href="#">Blog</a>
+      </div>
+
+      <div class="credit">
+        tarafından oluşturulmuştur <span>Sevda Durmus</span> | Tüm Hakları Saklıdır
+      </div>
+    </section>
+    <!--! footer section end  -->
+
+    <script src="js/script.js"></script>
+  </body>
+</html>

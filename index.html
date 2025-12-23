@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.1/css/all.min.css"
+      integrity="sha512-KfkfwYDsLkIlwQp6LFnl8zNdLGxu9YAA1QvwINks4PhcElQSvqcyVLLD9aMhXd13uQjoXtEKNosOWaZqXgel0g=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <title>Lezzet Durağı</title>
+    <link rel="stylesheet" href="styles/style.css" />
+  </head>
+  <body>
+    <!--! header section start  -->
+    <header class="header">
+      <a href="#" class="logo">
+        <img src="images/logo.png" alt="logo" />
+      </a>
+      <nav class="navbar">
+        <a href="index.html" class="active">Ana Sayfa</a>
+        <a href="about.html">Hakkımda</a>
+        <a href="menu.html">Menü</a>
+        <a href="products.html">Ürünler</a>
+        <a href="review.html">Yorumlar</a>
+        <a href="contact.html">İletişim</a>
+        <a href="blogs.html">Blog</a>
+      </nav>
+
+      <div class="buttons">
+        <button id="search-btn">
+          <i class="fas fa-search"></i>
+        </button>
+        <button id="cart-btn">
+          <i class="fas fa-shopping-cart"></i>
+        </button>
+        <button id="menu-btn">
+          <i class="fas fa-bars"></i>
+        </button>
+      </div>
+
+      <div class="search-form">
+        <input
+          type="text"
+          class="search-input"
+          id="search-box"
+          placeholder="search here"
+        />
+        <i class="fas fa-search"></i>
+      </div>
+
+      <div class="cart-items-container">
+        <div class="cart-item">
+          <i class="fas fa-times"></i>
+          <img src="images/menu-1.png" alt="menu" />
+          <div class="content">
+            <h3>sepet ögesi 01</h3>
+            <div class="price">TL 150.99/-</div>
+          </div>
+        </div>
+        <div class="cart-item">
+          <i class="fas fa-times"></i>
+          <img src="images/menu-2.png" alt="menu" />
+          <div class="content">
+            <h3>sepet ögesi 02</h3>
+            <div class="price">TL 150.99/-</div>
+          </div>
+        </div>
+        <div class="cart-item">
+          <i class="fas fa-times"></i>
+          <img src="images/menu-3.png" alt="menu" />
+          <div class="content">
+            <h3>sepet ögesi 03</h3>
+            <div class="price">TL 150.99/-</div>
+          </div>
+        </div>
+        <div class="cart-item">
+          <i class="fas fa-times"></i>
+          <img src="images/menu-4.png" alt="menu" />
+          <div class="content">
+            <h3>sepet ögesi 04</h3>
+            <div class="price">TL 150.99/-</div>
+          </div>
+        </div>
+        <a href="#" class="btn">şimdi ödeme yap</a>
+      </div>
+    </header>
+    <!--! header section end  -->
+
+    <!--! home section start  -->
+    <section class="home" id="home">
+      <div class="content">
+        <h3>EVE HIZLI TESLİMAT</h3>
+        <p>
+        Lezzetli yemekler,hızlı servis,mutlu anlar.
+        </p>
+        <a href="#" class="btn">Şimdi Sipariş Ver</a>
+      </div>
+    </section>
+    <!--! home section end  -->
+
+    <!--! menu section start  -->
+    <section class="menu" id="menu">
+      <h1 class="heading"><span>Menümüz</span></h1>
+      <div class="box-container">
+        <div class="box">
+          <div class="box-head">
+            <img src="images/menu-1.png" alt="menu" />
+            <span class="menu-category">PIZZA</span>
+            <h3>6 Mini Pizza</h3>
+            <div class="price">TL 734,93<span> 839,93</span></div>
+          </div>
+          <div class="box-bottom">
+            <a href="#" class="btn">sepete ekle</a>
+          </div>
+        </div>
+        <div class="box">
+          <div class="box-head">
+            <img src="images/menu-2.png" alt="menu" />
+            <span class="menu-category">Burger</span>
+            <h3>5 Mini Burger</h3>
+            <div class="price">TL 699,93 <span>769,93</span></div>
+          </div>
+          <div class="box-bottom">
+            <a href="#" class="btn">sepete ekle</a>
+          </div>
+        </div>
+        <div class="box">
+          <div class="box-head">
+            <img src="images/menu-3.png" alt="menu" />
+            <span class="menu-category">PIZZA</span>
+            <h3>2 Karışık Pizza</h3>
+            <div class="price">TL 419,93 <span> 550,93</span></div>
+          </div>
+          <div class="box-bottom">
+            <a href="#" class="btn">sepete ekle</a>
+          </div>
+        </div>
+        <div class="box">
+          <div class="box-head">
+            <img src="images/menu-4.png" alt="menu" />
+            <span class="menu-category">Burger</span>
+            <h3>3 Burger</h3>
+            <div class="price">TL 459,99<span>550,99</span></div>
+          </div>
+          <div class="box-bottom">
+            <a href="#" class="btn">sepete ekle</a>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!--! menu section end  -->
+
+    <!--! products section start  -->
+    <section class="products" id="products">
+      <h1 class="heading"> <span>Ürünlerimiz</span></h1>
+      <div class="box-container">
+        <div class="box">
+          <div class="box-head">
+            <span class="title">MINI BURGER</span>
+            <a href="#" class="name">Bacon Burger</a>
+          </div>
+          <div class="image">
+            <img src="images/product-1.png" alt="" />
+          </div>
+          <div class="box-bottom">
+            <div class="info">
+              <b class="price">TL 150</b>
+              <span class="amount">110gr / 300 Cal</span>
+            </div>
+            <div class="product-btn">
+              <a href="#">
+                <i class="fas fa-plus"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+        <div class="box">
+          <div class="box-head">
+            <span class="title">MINI BURGER</span>
+            <a href="#" class="name">Bacon Burger</a>
+          </div>
+          <div class="image">
+            <img src="images/product-2.png" alt="" />
+          </div>
+          <div class="box-bottom">
+            <div class="info">
+              <b class="price">TL 150</b>
+              <span class="amount">110gr / 300 Cal</span>
+            </div>
+            <div class="product-btn">
+              <a href="#">
+                <i class="fas fa-plus"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+        <div class="box dark-bg">
+          <div class="box-head">
+            <span class="title">MINI BURGER</span>
+            <a href="#" class="name">Bacon Burger</a>
+          </div>
+          <div class="image">
+            <img src="images/dark-product.jpg" alt="" />
+          </div>
+          <div class="box-bottom">
+            <div class="info">
+              <b class="price">TL 150</b>
+              <span class="amount">110gr / 300 Cal</span>
+            </div>
+            <div class="product-btn">
+              <a href="#">
+                <i class="fas fa-plus"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!--! products section end  -->
+
+    <!--! about section start  -->
+    <section class="about" id="about">
+      <h1 class="heading"><span>Hakkımızda</span></h1>
+      <div class="row">
+        <div class="image">
+          <img src="images/about.jpg" alt="about" />
+        </div>
+        <div class="content">
+          <h3>Burgerlerimizin Gizli Tarifi Nedir?</h3>
+          <p>
+            Lezzetimizin sırrı, özenle seçilmiş malzemeler, 
+            ustalıkla hazırlanmış tarifler ve tutkuyla yapılan sunumda saklı.
+             Her ısırıkta kaliteyi ve tazeliği hissedeceksiniz.
+
+          </p>
+          <p>
+            Damak tadınıza hitap eden özel karışımlrımızla,
+            burger deneyiminizi bir üst seviyeye taşıyoruz.
+          </p>
+          <p>
+            Sadece bir burger değil, bir lezzet yolculuğu sunuyoruz.
+            Hazır mısınız?
+          </p>
+          <a href="#" class="btn">daha fazla bilgi edin</a>
+        </div>
+      </div>
+    </section>
+    <!--! about section end  -->
+
+    <!--! review section start  -->
+    <section class="review" id="review">
+      <h1 class="heading">Müşteri <span>Yorumları</span></h1>
+      <div class="box-container">
+        <div class="box">
+          <img src="images/quote.png" alt="quote" />
+          <p>
+            “Hayatımda yediğim en lezzetli burgerdi!
+             Ekmek yumuşacık, et tam kıvamında pişmişti. 
+             Siparişim çok hızlı geldi, kesinlikle tekrar sipariş vereceğim.”
+          </p>
+          <img src="images/avatar-1.png" alt="avatar" class="user" />
+          <h3>Berfin Esra Karakurt</h3>
+          <div class="stars">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star-half-alt"></i>
+          </div>
+        </div>
+        <div class="box">
+          <img src="images/quote.png" alt="quote" />
+          <p>
+            “Sunum harikaydı, lezzet ise efsane! Mini burgerler tam porsiyonluk ve doyurucu. 
+            Fiyat–performans açısından çok başarılı.”
+          </p>
+          <img src="images/avatar-2.png" alt="avatar" class="user" />
+          <h3>Ahmet Aslan</h3>
+          <div class="stars">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star-half-alt"></i>
+          </div>
+        </div>
+        <div class="box">
+          <img src="images/quote.png" alt="quote" />
+          <p>           
+          “Arkadaşlarımla denedik, herkes bayıldı! Özellikle siyah ekmekli burger favorimiz oldu.
+           Hem görsel hem tat olarak çok etkileyici.”
+          </p>
+          <img src="images/avatar-3.jpeg" alt="avatar" class="user" />
+          <h3>Nilay Orhan</h3>
+          <div class="stars">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star-half-alt"></i>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!--! review section end  -->
+
+    <!--! contact section start  -->
+    <section class="contact" id="contact">
+      <h1 class="heading">Bize <span>Ulaşın</span></h1>
+      <div class="row">
+        <iframe
+          class="map"
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d12037.852231349814!2d28.985091699999998!3d41.03700175!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x14cab7650656bd63%3A0x8ca058b28c20b6c3!2zVGFrc2ltIE1leWRhbsSxLCBHw7xtw7zFn3N1eXUsIDM0NDM1IEJleW_En2x1L8Swc3RhbmJ1bA!5e0!3m2!1str!2str!4v1652655842555!5m2!1str!2str"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+        ></iframe>
+        <form>
+          <h3>İletişime Geç</h3>
+          <div class="inputBox">
+            <i class="fas fa-user"></i>
+            <input type="text" placeholder="isim" />
+          </div>
+          <div class="inputBox">
+            <i class="fas fa-envelope"></i>
+            <input type="email" placeholder="email" />
+          </div>
+          <div class="inputBox">
+            <i class="fas fa-phone"></i>
+            <input type="number" placeholder="telefon numarası" />
+          </div>
+          <input type="submit" class="btn" value="şimdi iletişime geçin" />
+        </form>
+      </div>
+    </section>
+    <!--! contact section end  -->
+
+    <!--! blogs section start  -->
+    <section class="blogs" id="blogs">
+      <h1 class="heading">Blogumuz <span></span></h1>
+      <div class="box-container">
+        <div class="box">
+          <div class="image">
+            <img src="images/blog-1.jpg" alt="blog" />
+          </div>
+          <div class="content">
+            <a href="#" class="title">Burger Nasıl Yapılır?</a>
+            <span>yazar sevda / 18 Aralık, 2025</span>
+            <p>
+              Evde lezzetli bir burger yapmak sandığınızdan çok daha kolay!
+               İster klasik bir hamburger, ister bol malzemeli gurme bir burger hazırlamak isteyin, temel adımlar oldukça benzer.
+                İşte adım adım ev yapımı burger tarifi:
+            </p>
+            <a href="#" class="btn">devamını oku</a>
+          </div>
+        </div>
+        <div class="box">
+          <div class="image">
+            <img src="images/blog-2.jpg" alt="blog" />
+          </div>
+          <div class="content">
+            <a href="#" class="title">Burger Nasıl Yapılır?</a>
+            <span>yazar sevda / 18 Aralık, 2025</span>
+            <p>
+              Evde lezzetli bir burger yapmak sandığınızdan çok daha kolay!
+               İster klasik bir hamburger, ister bol malzemeli gurme bir burger hazırlamak isteyin, temel adımlar oldukça benzer.
+                İşte adım adım ev yapımı burger tarifi:
+            </p>
+            <a href="#" class="btn">devamını oku</a>
+          </div>
+        </div>
+        <div class="box">
+          <div class="image">
+            <img src="images/blog-3.jpg" alt="blog" />
+          </div>
+          <div class="content">
+            <a href="#" class="title">Burger Nasıl Yapılır?</a>
+            <span>yazar sevda / 18 Aralık, 2025</span>
+            <p>
+              Evde lezzetli bir burger yapmak sandığınızdan çok daha kolay!
+               İster klasik bir hamburger, ister bol malzemeli gurme bir burger hazırlamak isteyin, temel adımlar oldukça benzer.
+                İşte adım adım ev yapımı burger tarifi:
+            </p>
+            <a href="#" class="btn">devamını oku</a>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!--! blogs section end  -->
+
+    <!--! footer section start  -->
+    <section class="footer">
+      <div class="search">
+        <input type="text" class="search-input" placeholder="Search" />
+        <button class="btn btn-primary">search</button>
+      </div>
+      <div class="share">
+        <a href="#" class="fab fa-facebook"></a>
+        <a href="#" class="fab fa-twitter"></a>
+        <a href="#" class="fab fa-instagram"></a>
+        <a href="#" class="fab fa-linkedin"></a>
+        <a href="#" class="fab fa-pinterest"></a>
+      </div>
+
+      <div class="links">
+        <a href="#" class="active">Ana Sayfa</a>
+        <a href="#">Hakkımda</a>
+        <a href="#">Menü</a>
+        <a href="#">Ürünler</a>
+        <a href="#">Yorumlar</a>
+        <a href="#">İletişim</a>
+        <a href="#">Blog</a>
+      </div>
+
+      <div class="credit">
+        tarafından oluşturulmuştur <span>Sevda Durmus</span> | Tüm Hakları Saklıdır
+      </div>
+    </section>
+    <!--! footer section end  -->
+
+    <script src="js/script.js"></script>
+  </body>
+</html>
